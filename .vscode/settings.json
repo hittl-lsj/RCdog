@@ -1,0 +1,13 @@
+{
+    "cortex-debug.openocdPath": "D:\\MSYS64\\MINGW64\\BIN\\OPENOCD.EXE",
+    "cortex-debug.armToolchainPath": "D:\\MSYS64\\MINGW64\\BIN",
+    "files.associations": {
+        "daemon.h": "c",
+        "ins_task.h": "c",
+        "stw_motor.h": "c",
+        "type_traits": "c",
+        "arm_math.h": "c",
+        "remote_control.h": "c",
+        "observer.h": "c"
+    }
+}
