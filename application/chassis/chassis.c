@@ -380,19 +380,6 @@ Leg_controller_param *leg_controller_param = Get_Leg_Controller_Param();
     else
     { // 正常工作
 
-        // STWMotorStop(hip_lb);
-        // STWMotorStop(hip_lf);
-        // STWMotorStop(hip_rb);
-        // STWMotorStop(hip_rf);
-        // STWMotorStop(calf_lb);
-        // STWMotorStop(calf_lf);
-        // STWMotorStop(calf_rb);
-        // STWMotorStop(calf_rf);
-        // STWMotorStop(thigh_lb);
-        // STWMotorStop(thigh_lf);
-        // STWMotorStop(thigh_rb);
-        // STWMotorStop(thigh_rf);
-
         STWMotorEnable(hip_lb);
         STWMotorEnable(hip_lf);
         STWMotorEnable(hip_rb);
